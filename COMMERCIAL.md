@@ -1,6 +1,6 @@
 # Commercial use
 
-The public license, [CC BY-NC 4.0](LICENSE), does not cover commercial use. For that you need a written license from KlopaPA.
+The public license, [CC BY-NC 4.0](LICENSE), does not cover commercial use. For that you need a written license from Ivan Buišić.
 
 You need one, for example, to use the icons:
 

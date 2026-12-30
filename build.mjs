@@ -7,7 +7,7 @@ const write = (path, text) => writeFileSync(new URL(path, import.meta.url), text
 
 const rules = [
     [/^<svg role="img" xmlns="http:\/\/www\.w3\.org\/2000\/svg" viewBox="0 0 120 120">/, 'must start like template.svg, with the 120 x 120 view box'],
-    [/<!-- Copyright \d{4} KlopaPA\. CC BY-NC 4\.0/, 'has no license line'],
+    [/<!-- Copyright \d{4} Ivan Buišić\. CC BY-NC 4\.0/, 'has no license line'],
     [/<title>[^<]+<\/title>/, 'has no title'],
     [/<g stroke="#2b1b14" stroke-width="4\.5"/, 'does not have the shared outline'],
     [/rx="3\.2" ry="4\.2"/, 'has no face'],

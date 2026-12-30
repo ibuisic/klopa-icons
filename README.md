@@ -24,13 +24,13 @@ Start from [`template.svg`](template.svg) and follow [CONTRIBUTING.md](CONTRIBUT
 
 ## License
 
-Copyright 2026 KlopaPA.
+Copyright 2026 Ivan Buišić.
 
 - **Non-commercial use** is free under [CC BY-NC 4.0](LICENSE): you may share and change the icons as long as you give credit.
 - **Commercial use** needs a separate license. See [COMMERCIAL.md](COMMERCIAL.md).
 
-Credit, for example: `Icons: Klopa icons by KlopaPA, CC BY-NC 4.0`, with a link to this repository.
+Credit, for example: `Icons: Klopa icons by Ivan Buišić, CC BY-NC 4.0`, with a link to this repository.
 
 The name KlopaPA, its logo and its butter mascot are not part of this set and are not licensed.
 
-The icons were made with the help of AI, under the direction of KlopaPA.
+The icons were made with the help of AI, under the direction of Ivan Buišić.

@@ -63,4 +63,4 @@ Do not ask for a copy of an existing icon, logo, brand or the style of a named a
 
 Open a pull request with one dish or a small group. If you cannot draw, open an issue with the name of the dish, a short description and what makes it different.
 
-By sending an icon you agree that KlopaPA may publish it under [CC BY-NC 4.0](LICENSE) and also license it for [commercial use](COMMERCIAL.md), without payment to you.
+By sending an icon you agree that Ivan Buišić may publish it under [CC BY-NC 4.0](LICENSE) and also license it for [commercial use](COMMERCIAL.md), without payment to you.
