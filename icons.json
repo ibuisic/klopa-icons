@@ -1,0 +1,582 @@
+[
+  {
+    "name": "ajvar",
+    "title": "Ajvar and spreads"
+  },
+  {
+    "name": "appetizer",
+    "title": "Appetizer"
+  },
+  {
+    "name": "asian-food",
+    "title": "Asian food"
+  },
+  {
+    "name": "asian-restaurant",
+    "title": "Asian restaurant"
+  },
+  {
+    "name": "bacon",
+    "title": "Bacon"
+  },
+  {
+    "name": "bakery",
+    "title": "Bakery"
+  },
+  {
+    "name": "baklava",
+    "title": "Baklava"
+  },
+  {
+    "name": "bean-stew",
+    "title": "Bean stew (pasulj)"
+  },
+  {
+    "name": "beetroot",
+    "title": "Beetroot"
+  },
+  {
+    "name": "birthday-cake",
+    "title": "Birthday cake"
+  },
+  {
+    "name": "bread",
+    "title": "Bread"
+  },
+  {
+    "name": "breadsticks",
+    "title": "Breadsticks"
+  },
+  {
+    "name": "breakfast",
+    "title": "Breakfast"
+  },
+  {
+    "name": "brownie",
+    "title": "Brownie"
+  },
+  {
+    "name": "bruschetta",
+    "title": "Bruschetta"
+  },
+  {
+    "name": "burek",
+    "title": "Burek"
+  },
+  {
+    "name": "burger",
+    "title": "Burger"
+  },
+  {
+    "name": "burrito",
+    "title": "Burrito"
+  },
+  {
+    "name": "cabbage-salad",
+    "title": "Cabbage salad"
+  },
+  {
+    "name": "caesar-salad",
+    "title": "Caesar salad"
+  },
+  {
+    "name": "cake",
+    "title": "Cake"
+  },
+  {
+    "name": "caprese-salad",
+    "title": "Caprese salad"
+  },
+  {
+    "name": "carrot-salad",
+    "title": "Carrot salad"
+  },
+  {
+    "name": "catering",
+    "title": "Catering"
+  },
+  {
+    "name": "cevapi",
+    "title": "Ćevapi"
+  },
+  {
+    "name": "cheeseburger",
+    "title": "Cheeseburger"
+  },
+  {
+    "name": "cheesecake",
+    "title": "Cheesecake"
+  },
+  {
+    "name": "chestnut-puree",
+    "title": "Chestnut purée"
+  },
+  {
+    "name": "chicken-burger",
+    "title": "Chicken burger"
+  },
+  {
+    "name": "chicken-drumstick",
+    "title": "Chicken drumstick"
+  },
+  {
+    "name": "chicken-in-sauce",
+    "title": "Chicken in sauce"
+  },
+  {
+    "name": "chicken-soup",
+    "title": "Chicken soup"
+  },
+  {
+    "name": "cream-soup",
+    "title": "Cream soup"
+  },
+  {
+    "name": "croissant",
+    "title": "Croissant"
+  },
+  {
+    "name": "cucumber-salad",
+    "title": "Cucumber salad"
+  },
+  {
+    "name": "dark-bread",
+    "title": "Dark bread"
+  },
+  {
+    "name": "djevrek",
+    "title": "Đevrek (bread ring)"
+  },
+  {
+    "name": "doughnut",
+    "title": "Doughnut"
+  },
+  {
+    "name": "fish",
+    "title": "Fish"
+  },
+  {
+    "name": "fish-soup",
+    "title": "Fish soup"
+  },
+  {
+    "name": "four-cheese-pizza",
+    "title": "Four cheese pizza"
+  },
+  {
+    "name": "french-fries",
+    "title": "French fries"
+  },
+  {
+    "name": "french-toast",
+    "title": "French toast (prženice)"
+  },
+  {
+    "name": "fried-cheese",
+    "title": "Fried cheese"
+  },
+  {
+    "name": "fried-egg",
+    "title": "Fried egg"
+  },
+  {
+    "name": "fried-rice",
+    "title": "Fried rice"
+  },
+  {
+    "name": "fruit-pie",
+    "title": "Fruit pie"
+  },
+  {
+    "name": "gnocchi",
+    "title": "Gnocchi"
+  },
+  {
+    "name": "goulash",
+    "title": "Goulash"
+  },
+  {
+    "name": "gourmet-meat-patties",
+    "title": "Gourmet meat patties (uštipci)"
+  },
+  {
+    "name": "greek-salad",
+    "title": "Greek salad"
+  },
+  {
+    "name": "green-salad",
+    "title": "Green salad"
+  },
+  {
+    "name": "grill",
+    "title": "Grill"
+  },
+  {
+    "name": "gyoza",
+    "title": "Gyoza"
+  },
+  {
+    "name": "hot-and-sour-soup",
+    "title": "Hot and sour soup"
+  },
+  {
+    "name": "hot-pepper",
+    "title": "Hot pepper"
+  },
+  {
+    "name": "ice-cream",
+    "title": "Ice cream"
+  },
+  {
+    "name": "kacamak",
+    "title": "Kačamak (polenta)"
+  },
+  {
+    "name": "karadjordje-schnitzel",
+    "title": "Karađorđe schnitzel"
+  },
+  {
+    "name": "kifla",
+    "title": "Kifla (bread crescent)"
+  },
+  {
+    "name": "krempita",
+    "title": "Krempita (custard slice)"
+  },
+  {
+    "name": "lasagne",
+    "title": "Lasagne"
+  },
+  {
+    "name": "lepinja",
+    "title": "Lepinja (flatbread)"
+  },
+  {
+    "name": "main-course",
+    "title": "Main course"
+  },
+  {
+    "name": "mashed-potatoes",
+    "title": "Mashed potatoes"
+  },
+  {
+    "name": "meatballs-in-sauce",
+    "title": "Meatballs in sauce (ćufte)"
+  },
+  {
+    "name": "menu",
+    "title": "Menu"
+  },
+  {
+    "name": "meze",
+    "title": "Meze"
+  },
+  {
+    "name": "mixed-grill",
+    "title": "Mixed grill"
+  },
+  {
+    "name": "moussaka",
+    "title": "Moussaka"
+  },
+  {
+    "name": "muesli",
+    "title": "Muesli"
+  },
+  {
+    "name": "muffin",
+    "title": "Muffin"
+  },
+  {
+    "name": "mushroom",
+    "title": "Mushroom"
+  },
+  {
+    "name": "nachos",
+    "title": "Nachos"
+  },
+  {
+    "name": "noodles",
+    "title": "Noodles"
+  },
+  {
+    "name": "olives",
+    "title": "Olives"
+  },
+  {
+    "name": "omelette",
+    "title": "Omelette"
+  },
+  {
+    "name": "onion-rings",
+    "title": "Onion rings"
+  },
+  {
+    "name": "open-sign",
+    "title": "Open sign"
+  },
+  {
+    "name": "pancakes",
+    "title": "Pancakes (palačinke)"
+  },
+  {
+    "name": "pasta",
+    "title": "Pasta"
+  },
+  {
+    "name": "pastry-shop",
+    "title": "Pastry shop"
+  },
+  {
+    "name": "pea-stew",
+    "title": "Pea stew"
+  },
+  {
+    "name": "petit-fours",
+    "title": "Small cakes"
+  },
+  {
+    "name": "pistachio-chocolate",
+    "title": "Pistachio chocolate"
+  },
+  {
+    "name": "pizza",
+    "title": "Pizza"
+  },
+  {
+    "name": "pizza-capricciosa",
+    "title": "Pizza capricciosa"
+  },
+  {
+    "name": "pizza-funghi",
+    "title": "Pizza funghi"
+  },
+  {
+    "name": "pizza-margherita",
+    "title": "Pizza margherita"
+  },
+  {
+    "name": "pizza-pepperoni",
+    "title": "Pepperoni pizza"
+  },
+  {
+    "name": "pizza-prosciutto",
+    "title": "Pizza with prosciutto"
+  },
+  {
+    "name": "pizza-slice",
+    "title": "Pizza slice"
+  },
+  {
+    "name": "pizzeria",
+    "title": "Pizzeria"
+  },
+  {
+    "name": "pljeskavica",
+    "title": "Pljeskavica (grilled patty)"
+  },
+  {
+    "name": "pogacice",
+    "title": "Pogačice (scones with cracklings)"
+  },
+  {
+    "name": "pork-knuckle",
+    "title": "Pork knuckle"
+  },
+  {
+    "name": "projice",
+    "title": "Projice (cornbread muffins)"
+  },
+  {
+    "name": "quesadilla",
+    "title": "Quesadilla"
+  },
+  {
+    "name": "raznjici",
+    "title": "Ražnjići (skewers)"
+  },
+  {
+    "name": "restaurant",
+    "title": "Restaurant"
+  },
+  {
+    "name": "ribs",
+    "title": "Ribs"
+  },
+  {
+    "name": "rice-pudding",
+    "title": "Rice pudding (sutlijaš)"
+  },
+  {
+    "name": "risotto",
+    "title": "Risotto"
+  },
+  {
+    "name": "roast-lamb",
+    "title": "Roast lamb"
+  },
+  {
+    "name": "roast-meat",
+    "title": "Roast meat"
+  },
+  {
+    "name": "roasted-pepper",
+    "title": "Roasted pepper"
+  },
+  {
+    "name": "russian-salad",
+    "title": "Russian salad"
+  },
+  {
+    "name": "salad",
+    "title": "Salad"
+  },
+  {
+    "name": "salmon",
+    "title": "Salmon"
+  },
+  {
+    "name": "sandwich",
+    "title": "Sandwich"
+  },
+  {
+    "name": "sarma",
+    "title": "Sarma (cabbage rolls)"
+  },
+  {
+    "name": "sausage",
+    "title": "Sausage"
+  },
+  {
+    "name": "sausage-roll",
+    "title": "Sausage roll"
+  },
+  {
+    "name": "savory-pie",
+    "title": "Savory pie (pita)"
+  },
+  {
+    "name": "scrambled-eggs",
+    "title": "Scrambled eggs"
+  },
+  {
+    "name": "seafood-pasta",
+    "title": "Seafood pasta"
+  },
+  {
+    "name": "serbian-salad",
+    "title": "Serbian salad"
+  },
+  {
+    "name": "shopska-salad",
+    "title": "Shopska salad"
+  },
+  {
+    "name": "soup",
+    "title": "Soup"
+  },
+  {
+    "name": "spaghetti-bolognese",
+    "title": "Spaghetti bolognese"
+  },
+  {
+    "name": "spaghetti-carbonara",
+    "title": "Spaghetti carbonara"
+  },
+  {
+    "name": "spicy-pizza",
+    "title": "Spicy pizza"
+  },
+  {
+    "name": "spring-rolls",
+    "title": "Spring rolls"
+  },
+  {
+    "name": "squid",
+    "title": "Squid"
+  },
+  {
+    "name": "steak",
+    "title": "Steak"
+  },
+  {
+    "name": "stew-pot",
+    "title": "Cooking pot"
+  },
+  {
+    "name": "strudel",
+    "title": "Strudel"
+  },
+  {
+    "name": "sweet-pizza",
+    "title": "Sweet pizza"
+  },
+  {
+    "name": "taco",
+    "title": "Taco"
+  },
+  {
+    "name": "tarator",
+    "title": "Tarator"
+  },
+  {
+    "name": "tiramisu",
+    "title": "Tiramisu"
+  },
+  {
+    "name": "tomato-salad",
+    "title": "Tomato salad"
+  },
+  {
+    "name": "tomato-soup",
+    "title": "Tomato soup"
+  },
+  {
+    "name": "tres-leches",
+    "title": "Tres leches (trileće)"
+  },
+  {
+    "name": "trout",
+    "title": "Trout"
+  },
+  {
+    "name": "tufahija",
+    "title": "Tufahija (stuffed apple)"
+  },
+  {
+    "name": "tuna-salad",
+    "title": "Tuna salad"
+  },
+  {
+    "name": "tursija",
+    "title": "Turšija (pickles)"
+  },
+  {
+    "name": "ustipci",
+    "title": "Uštipci (fritters)"
+  },
+  {
+    "name": "veal-soup",
+    "title": "Veal soup"
+  },
+  {
+    "name": "vegetarian-pizza",
+    "title": "Vegetarian pizza"
+  },
+  {
+    "name": "waffle",
+    "title": "Waffle"
+  },
+  {
+    "name": "wiener-schnitzel",
+    "title": "Wiener schnitzel"
+  },
+  {
+    "name": "wrap",
+    "title": "Wrap"
+  },
+  {
+    "name": "zito",
+    "title": "Žito (sweet wheat with cream)"
+  }
+]
