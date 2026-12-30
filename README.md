@@ -16,6 +16,10 @@ All of them are in [`icons/`](icons), with names in [`icons.json`](icons.json). 
 
 Every icon has a 120 × 120 view box, a transparent background and no outside files or fonts.
 
+## Make a new icon
+
+Start from [`template.svg`](template.svg) and follow [CONTRIBUTING.md](CONTRIBUTING.md): steps, style, colors and a ready text for an AI assistant.
+
 ## License
 
 Copyright 2026 KlopaPA.

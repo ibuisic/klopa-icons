@@ -152,12 +152,12 @@
     "title": "Doughnut"
   },
   {
-    "name": "fish",
-    "title": "Fish"
-  },
-  {
     "name": "fish-soup",
     "title": "Fish soup"
+  },
+  {
+    "name": "fish",
+    "title": "Fish"
   },
   {
     "name": "four-cheese-pizza",
@@ -340,10 +340,6 @@
     "title": "Pistachio chocolate"
   },
   {
-    "name": "pizza",
-    "title": "Pizza"
-  },
-  {
     "name": "pizza-capricciosa",
     "title": "Pizza capricciosa"
   },
@@ -366,6 +362,10 @@
   {
     "name": "pizza-slice",
     "title": "Pizza slice"
+  },
+  {
+    "name": "pizza",
+    "title": "Pizza"
   },
   {
     "name": "pizzeria",
@@ -444,12 +444,12 @@
     "title": "Sarma (cabbage rolls)"
   },
   {
-    "name": "sausage",
-    "title": "Sausage"
-  },
-  {
     "name": "sausage-roll",
     "title": "Sausage roll"
+  },
+  {
+    "name": "sausage",
+    "title": "Sausage"
   },
   {
     "name": "savory-pie",
