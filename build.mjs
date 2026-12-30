@@ -46,6 +46,6 @@ const cards = icons.map(({ name, title }) => `    <li><a href="icons/${name}.svg
 write('icons.json', JSON.stringify(icons.map(({ name, title }) => ({ name, title: plain(title) })), null, 2) + '\n');
 write('index.html', read('index.html')
     .replace(/<ul>[\s\S]*<\/ul>/, () => `<ul>\n${cards.join('\n')}\n</ul>`)
-    .replace(/\d+ SVG icons/, `${icons.length} SVG icons`));
+    .replace(/\d+ SVG icons/g, `${icons.length} SVG icons`));
 write('README.md', read('README.md').replace(/\d+ friendly SVG icons/, `${icons.length} friendly SVG icons`));
 console.log(`${icons.length} icons are fine.`);

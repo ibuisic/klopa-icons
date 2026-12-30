@@ -8,6 +8,8 @@
 
 All of them are in [`icons/`](icons), with names in [`icons.json`](icons.json). Look through them and search on the [preview page](https://ibuisic.github.io/klopa-icons/).
 
+Or [download the whole set](https://github.com/ibuisic/klopa-icons/releases/latest) as SVG and 512 × 512 PNG.
+
 ## Use
 
 ```html
