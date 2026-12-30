@@ -6,7 +6,7 @@
 
 <img src="icons/burek.svg" width="72" alt="burek"> <img src="icons/cevapi.svg" width="72" alt="cevapi"> <img src="icons/sarma.svg" width="72" alt="sarma"> <img src="icons/pljeskavica.svg" width="72" alt="pljeskavica"> <img src="icons/karadjordje-schnitzel.svg" width="72" alt="karadjordje-schnitzel"> <img src="icons/ajvar.svg" width="72" alt="ajvar"> <img src="icons/shopska-salad.svg" width="72" alt="shopska-salad"> <img src="icons/krempita.svg" width="72" alt="krempita"> <img src="icons/baklava.svg" width="72" alt="baklava"> <img src="icons/kacamak.svg" width="72" alt="kacamak">
 
-All of them are in [`icons/`](icons), with names in [`icons.json`](icons.json). Open [`index.html`](index.html) in a browser to look through them and search.
+All of them are in [`icons/`](icons), with names in [`icons.json`](icons.json). Look through them and search on the [preview page](https://ibuisic.github.io/klopa-icons/).
 
 ## Use
 
